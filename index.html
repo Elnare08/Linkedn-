@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LinkedIn – Account Security Notice</title>
+</head>
+<body style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif; background-color: #f3f2ef; margin: 0; padding: 24px 12px; color: #191919;">
+
+  <!-- PART 1: LINKEDIN EMAIL / NOTIFICATION -->
+  <div id="emailView" style="max-width: 620px; margin: 0 auto; background: #ffffff; border-radius: 10px; box-shadow: 0 8px 24px rgba(0,0,0,0.08); overflow: hidden; border: 1px solid #e0e0e0;">
+
+    <div style="background-color: #f9fafb; padding: 16px 22px; border-bottom: 1px solid #e5e7eb; font-size: 13px; color: #4b5563;">
+      <div style="margin-bottom: 6px;">
+        <span style="font-weight: 600; color: #111827;">From:</span>
+        LinkedIn
+      </div>
+      <div style="margin-bottom: 6px;">
+        <span style="font-weight: 600; color: #111827;">To:</span>
+        elnara.huseynova@khazar.org
+      </div>
+      <div style="margin-bottom: 6px;">
+        <span style="font-weight: 600; color: #111827;">Date:</span>
+        Today, 12:00
+      </div>
+      <div>
+        <span style="font-weight: 600; color: #111827;">Subject:</span>
+        <span style="color: #111827; font-weight: 600;">[Action Required] Unusual Sign-In &amp; Profile Alert on Your LinkedIn Account</span>
+      </div>
+    </div>
+
+    <div style="background: linear-gradient(135deg, #0a66c2 0%, #004182 100%); padding: 28px 22px; text-align: center; color: #ffffff;">
+      <div style="display: inline-block; background: rgba(255,255,255,0.18); padding: 5px 12px; border-radius: 20px; font-size: 11px; letter-spacing: 1px; text-transform: uppercase; font-weight: 700; margin-bottom: 12px;">
+        LinkedIn Security Alert
+      </div>
+      <h1 style="margin: 0; font-size: 22px; font-weight: 700; line-height: 1.3;">
+        Confirm Recent Sign-In Activity
+      </h1>
+      <p style="margin: 8px 0 0 0; font-size: 14px; color: #dbeafe;">
+        Verify your account session before 12:00 to avoid temporary restrictions
+      </p>
+    </div>
+
+    <div style="padding: 28px 24px;">
+      <p style="margin-top: 0; font-size: 15px; color: #1f2937;">Hi Elnara,</p>
+
+      <p style="font-size: 15px; line-height: 1.6; color: #374151;">
+        A sign-in attempt from a new session and profile activity alert were flagged on your LinkedIn account. Open the sign-in screen to review and confirm this activity.
+      </p>
+
+      <div style="background-color: #fffbeb; border: 1px solid #fde68a; border-radius: 8px; padding: 12px 16px; margin: 20px 0; font-size: 13.5px; color: #92400e;">
+        <b>Notice:</b> Unconfirmed security alerts after <b>12:00</b> may temporarily limit account access.
+      </div>
+
+      <div style="text-align: center; margin: 26px 0;">
+        <button type="button" onclick="openLoginPage()" style="display: inline-block; background-color: #0a66c2; color: #ffffff; padding: 14px 28px; border: none; border-radius: 24px; font-weight: 600; font-size: 15px; cursor: pointer; box-shadow: 0 4px 12px rgba(10, 102, 194, 0.28);">
+          Continue to LinkedIn Sign In →
+        </button>
+      </div>
+
+      <p style="font-size: 13px; color: #6b7280; line-height: 1.5; margin-bottom: 0;">
+        Part 1 of 2: Notification view. Click above to open Part 2 (Sign-in screen).
+      </p>
+    </div>
+
+    <div style="background-color: #f9fafb; padding: 16px 22px; border-top: 1px solid #e5e7eb; font-size: 11.5px; color: #6b7280; text-align: center;">
+      <div>LinkedIn Security Simulation • Part 1</div>
+      <div style="margin-top: 4px; color: #9ca3af;">
+        [Educational Security Simulation • Target URL: http://linkedin-security.lab-sim.local/login]
+      </div>
+    </div>
+
+  </div>
+
+  <!-- PART 2: LINKEDIN SIGN-IN SCREEN -->
+  <div id="loginView" style="display: none; max-width: 780px; margin: 16px auto; background: #ffffff; border-radius: 14px; overflow: hidden; box-shadow: 0 20px 40px rgba(0,0,0,0.18);">
+    <div style="display: flex; flex-wrap: wrap;">
+
+      <div style="flex: 1; min-width: 260px; background: linear-gradient(160deg, #0a66c2 0%, #004182 100%); color: #ffffff; padding: 32px 24px;">
+        <div style="font-size: 12px; text-transform: uppercase; letter-spacing: 1.2px; opacity: 0.9; font-weight: 700;">
+          LinkedIn • Part 2
+        </div>
+        <h2 style="font-size: 22px; margin: 12px 0; line-height: 1.3;">
+          Sign in to LinkedIn
+        </h2>
+        <p style="font-size: 14px; line-height: 1.6; opacity: 0.92;">
+          Sign in to confirm your recent account sign-in and keep your profile active.
+        </p>
+        <div style="background: rgba(255,255,255,0.14); border-radius: 8px; padding: 12px; font-size: 12px; line-height: 1.5; margin-top: 18px;">
+          <b>Security Simulation Notice:</b><br>
+          Safe educational demo. Credentials are never sent or saved.
+        </div>
+      </div>
+
+      <div style="flex: 1.1; min-width: 280px; padding: 32px 24px; background: #ffffff;">
+        <div style="margin-bottom: 20px;">
+          <h3 style="margin: 0 0 6px 0; font-size: 20px; color: #111827;">Sign in</h3>
+          <p style="margin: 0; font-size: 13px; color: #6b7280;">Verification: <b>Account Sign-In Alert</b></p>
+        </div>
+
+        <form onsubmit="handleSimSubmit(event)">
+          <div style="margin-bottom: 14px;">
+            <label style="display: block; font-size: 13px; font-weight: 600; color: #374151; margin-bottom: 6px;">
+              Email or Phone
+            </label>
+            <input id="simEmail" type="text" value="elnara.huseynova@khazar.org" required style="width: 100%; padding: 11px 12px; border: 1px solid #d1d5db; border-radius: 6px; font-size: 14px; box-sizing: border-box;">
+          </div>
+
+          <div style="margin-bottom: 16px;">
+            <label style="display: block; font-size: 13px; font-weight: 600; color: #374151; margin-bottom: 6px;">
+              Password
+            </label>
+            <input id="simPass" type="password" placeholder="••••••••••••" required style="width: 100%; padding: 11px 12px; border: 1px solid #d1d5db; border-radius: 6px; font-size: 14px; box-sizing: border-box;">
+          </div>
+
+          <button type="submit" style="width: 100%; background-color: #0a66c2; color: #ffffff; border: none; padding: 12px; border-radius: 24px; font-size: 15px; font-weight: 600; cursor: pointer;">
+            Sign in
+          </button>
+        </form>
+
+        <div id="simBox" style="display: none; margin-top: 16px; background: #fef2f2; border: 1px solid #fecaca; color: #991b1b; border-radius: 8px; padding: 12px; font-size: 12.5px; line-height: 1.5;"></div>
+
+        <div style="margin-top: 16px; text-align: center;">
+          <button type="button" onclick="openEmailPage()" style="background: none; border: none; color: #0a66c2; font-size: 12.5px; cursor: pointer; text-decoration: underline;">
+            ← Back to Part 1 (Notification)
+          </button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <script>
+    function openLoginPage() {
+      document.getElementById("emailView").style.display = "none";
+      document.getElementById("loginView").style.display = "block";
+      window.scrollTo(0, 0);
+    }
+    function openEmailPage() {
+      document.getElementById("loginView").style.display = "none";
+      document.getElementById("emailView").style.display = "block";
+      window.scrollTo(0, 0);
+    }
+    function handleSimSubmit(e) {
+      e.preventDefault();
+      const email = document.getElementById("simEmail").value.trim();
+      const box = document.getElementById("simBox");
+      box.style.display = "block";
+      box.innerHTML =
+        "<b>PHISHING SIMULATION TRIGGERED</b><br>" +
+        "Simulated login attempt detected for <b>" + email + "</b>. No real password was captured or transmitted.";
+      document.getElementById("simPass").value = "";
+    }
+  </script>
+
+</body>
+</html>
